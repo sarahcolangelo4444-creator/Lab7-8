@@ -1,1 +1,14 @@
 
+.is-saved {
+  outline: 3px solid var(--bs-primary-border);
+}
+.filter-btn.is-active {
+  outline: 3px solid var(--bs-primary-border);
+}
+
+/* Allow navigation and filters to wrap on narrow screens. */
+header, header > div, #filters {
+  flex-wrap: wrap;
+}
+header { gap: 1rem; }
+.is-invalid ~ .invalid-feedback { display: block; }
