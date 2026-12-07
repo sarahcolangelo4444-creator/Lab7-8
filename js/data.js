@@ -47,5 +47,7 @@ const items = [
         title: "Greek Salad",
         category: "Meals",
         price: 8
+
+        
     }
 ];
